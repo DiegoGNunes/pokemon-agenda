@@ -1,0 +1,10 @@
+C:\Users\diego.gnunes\source\repos\pokemon-agenda\pokemon-agenda\bin\Debug\pokemon-agenda.exe.config
+C:\Users\diego.gnunes\source\repos\pokemon-agenda\pokemon-agenda\bin\Debug\pokemon-agenda.exe
+C:\Users\diego.gnunes\source\repos\pokemon-agenda\pokemon-agenda\bin\Debug\pokemon-agenda.pdb
+C:\Users\diego.gnunes\source\repos\pokemon-agenda\pokemon-agenda\obj\Debug\pokemon-agenda.csproj.AssemblyReference.cache
+C:\Users\diego.gnunes\source\repos\pokemon-agenda\pokemon-agenda\obj\Debug\pokemon_agenda.FmCadastroPokemon.resources
+C:\Users\diego.gnunes\source\repos\pokemon-agenda\pokemon-agenda\obj\Debug\pokemon_agenda.Properties.Resources.resources
+C:\Users\diego.gnunes\source\repos\pokemon-agenda\pokemon-agenda\obj\Debug\pokemon-agenda.csproj.GenerateResource.cache
+C:\Users\diego.gnunes\source\repos\pokemon-agenda\pokemon-agenda\obj\Debug\pokemon-agenda.csproj.CoreCompileInputs.cache
+C:\Users\diego.gnunes\source\repos\pokemon-agenda\pokemon-agenda\obj\Debug\pokemon-agenda.exe
+C:\Users\diego.gnunes\source\repos\pokemon-agenda\pokemon-agenda\obj\Debug\pokemon-agenda.pdb
