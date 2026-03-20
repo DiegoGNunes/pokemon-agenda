@@ -17,6 +17,7 @@ namespace pokemon_agenda
             InitializeComponent();
         }
 
+        
         private void fnLimpar()
         {
             txtNome.Clear();
@@ -32,6 +33,10 @@ namespace pokemon_agenda
             string nomePokemon = txtNome.Text;
             string tipoPokemon = cbTipo.Text;
             int nivelPokemon = (int)numNivel.Value;
+
+            Pokemon poke = new Pokemon(nomePokemon, tipoPokemon, nivelPokemon);
+
+            poke.fnDescricao();
 
 
             MessageBox.Show($"o Pokémon {nomePokemon} do tipo {tipoPokemon}" +
