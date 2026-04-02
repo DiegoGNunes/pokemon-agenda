@@ -12,9 +12,25 @@ namespace pokemon_agenda
 {
     public partial class FmCadastroPokemon : Form
     {
+        BindingList<Pokemon> listaPokemon = new BindingList<Pokemon>();
         public FmCadastroPokemon()
         {
             InitializeComponent();
+            // DataGridView Visualizador organizado de dados
+
+            Pokemon p1 = new Pokemon("Pikachu", "Elétrico", 5);
+            Pokemon p2 = new Pokemon("Charmander", "Fogo", 99);
+            Pokemon p3 = new Pokemon("Bulbasaur", "Grama", 15);
+            Pokemon p4 = new Pokemon("Squirtle", "Água", 29);
+
+            listaPokemon.Add(p1);
+            listaPokemon.Add(p2);
+            listaPokemon.Add(p3);
+            listaPokemon.Add(p4);
+
+            dgvListaPokemon.DataSource = listaPokemon;
+
+
         }
 
         
@@ -37,10 +53,9 @@ namespace pokemon_agenda
             Pokemon poke = new Pokemon(nomePokemon, tipoPokemon, nivelPokemon);
 
             poke.fnDescricao();
+            listaPokemon.Add(poke);
 
 
-            MessageBox.Show($"o Pokémon {nomePokemon} do tipo {tipoPokemon}" +
-                $" foi cadastrado com o nível {nivelPokemon}");
             fnLimpar();
         }
 
@@ -48,6 +63,11 @@ namespace pokemon_agenda
         {
             fnLimpar();
 
+        }
+
+        private void FmCadastroPokemon_Load(object sender, EventArgs e)
+        {
+            
         }
     }
 }
