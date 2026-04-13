@@ -3,20 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\diego.gnunes\\source\\repos\\pokemon-agenda\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{87C9274F-F55D-40E3-B8EF-FB7A8A527B48}|pokemon-agenda\\pokemon-agenda.csproj|c:\\users\\diego.gnunes\\source\\repos\\pokemon-agenda\\pokemon-agenda\\formdetalhespokemon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{87C9274F-F55D-40E3-B8EF-FB7A8A527B48}|pokemon-agenda\\pokemon-agenda.csproj|solutionrelative:pokemon-agenda\\formdetalhespokemon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{87C9274F-F55D-40E3-B8EF-FB7A8A527B48}|pokemon-agenda\\pokemon-agenda.csproj|C:\\Users\\diego.gnunes\\source\\repos\\pokemon-agenda\\pokemon-agenda\\formdetalhespokemon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87C9274F-F55D-40E3-B8EF-FB7A8A527B48}|pokemon-agenda\\pokemon-agenda.csproj|solutionrelative:pokemon-agenda\\formdetalhespokemon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{87C9274F-F55D-40E3-B8EF-FB7A8A527B48}|pokemon-agenda\\pokemon-agenda.csproj|c:\\users\\diego.gnunes\\source\\repos\\pokemon-agenda\\pokemon-agenda\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{87C9274F-F55D-40E3-B8EF-FB7A8A527B48}|pokemon-agenda\\pokemon-agenda.csproj|solutionrelative:pokemon-agenda\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{87C9274F-F55D-40E3-B8EF-FB7A8A527B48}|pokemon-agenda\\pokemon-agenda.csproj|C:\\Users\\diego.gnunes\\source\\repos\\pokemon-agenda\\pokemon-agenda\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87C9274F-F55D-40E3-B8EF-FB7A8A527B48}|pokemon-agenda\\pokemon-agenda.csproj|solutionrelative:pokemon-agenda\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{87C9274F-F55D-40E3-B8EF-FB7A8A527B48}|pokemon-agenda\\pokemon-agenda.csproj|C:\\Users\\diego.gnunes\\source\\repos\\pokemon-agenda\\pokemon-agenda\\pokemon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{87C9274F-F55D-40E3-B8EF-FB7A8A527B48}|pokemon-agenda\\pokemon-agenda.csproj|solutionrelative:pokemon-agenda\\pokemon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{87C9274F-F55D-40E3-B8EF-FB7A8A527B48}|pokemon-agenda\\pokemon-agenda.csproj|C:\\Users\\diego.gnunes\\source\\repos\\pokemon-agenda\\pokemon-agenda\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{87C9274F-F55D-40E3-B8EF-FB7A8A527B48}|pokemon-agenda\\pokemon-agenda.csproj|solutionrelative:pokemon-agenda\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{87C9274F-F55D-40E3-B8EF-FB7A8A527B48}|pokemon-agenda\\pokemon-agenda.csproj|c:\\users\\diego.gnunes\\source\\repos\\pokemon-agenda\\pokemon-agenda\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{87C9274F-F55D-40E3-B8EF-FB7A8A527B48}|pokemon-agenda\\pokemon-agenda.csproj|solutionrelative:pokemon-agenda\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87C9274F-F55D-40E3-B8EF-FB7A8A527B48}|pokemon-agenda\\pokemon-agenda.csproj|C:\\Users\\diego.gnunes\\source\\repos\\pokemon-agenda\\pokemon-agenda\\formdetalhespokemon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{87C9274F-F55D-40E3-B8EF-FB7A8A527B48}|pokemon-agenda\\pokemon-agenda.csproj|solutionrelative:pokemon-agenda\\formdetalhespokemon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,11 +30,28 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "FormDetalhesPokemon.cs",
+              "DocumentMoniker": "C:\\Users\\diego.gnunes\\source\\repos\\pokemon-agenda\\pokemon-agenda\\FormDetalhesPokemon.cs",
+              "RelativeDocumentMoniker": "pokemon-agenda\\FormDetalhesPokemon.cs",
+              "ToolTip": "C:\\Users\\diego.gnunes\\source\\repos\\pokemon-agenda\\pokemon-agenda\\FormDetalhesPokemon.cs",
+              "RelativeToolTip": "pokemon-agenda\\FormDetalhesPokemon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T01:17:02.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "FormDetalhesPokemon.cs [Design]",
               "DocumentMoniker": "C:\\Users\\diego.gnunes\\source\\repos\\pokemon-agenda\\pokemon-agenda\\FormDetalhesPokemon.cs",
               "RelativeDocumentMoniker": "pokemon-agenda\\FormDetalhesPokemon.cs",
@@ -48,27 +69,27 @@
               "RelativeDocumentMoniker": "pokemon-agenda\\Pokemon.cs",
               "ToolTip": "C:\\Users\\diego.gnunes\\source\\repos\\pokemon-agenda\\pokemon-agenda\\Pokemon.cs",
               "RelativeToolTip": "pokemon-agenda\\Pokemon.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAA9wCYAAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwD0AAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-19T23:29:56.453Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\diego.gnunes\\source\\repos\\pokemon-agenda\\pokemon-agenda\\Form1.cs",
               "RelativeDocumentMoniker": "pokemon-agenda\\Form1.cs",
               "ToolTip": "C:\\Users\\diego.gnunes\\source\\repos\\pokemon-agenda\\pokemon-agenda\\Form1.cs",
               "RelativeToolTip": "pokemon-agenda\\Form1.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAADwv0MAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAowHAAAABvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-18T22:50:41.671Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\diego.gnunes\\source\\repos\\pokemon-agenda\\pokemon-agenda\\Form1.cs",
               "RelativeDocumentMoniker": "pokemon-agenda\\Form1.cs",

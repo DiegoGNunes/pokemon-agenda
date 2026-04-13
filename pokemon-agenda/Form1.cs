@@ -69,5 +69,49 @@ namespace pokemon_agenda
         {
             
         }
+
+        private void btnVisualizar_Click(object sender, EventArgs e)
+        {
+            if (dgvListaPokemon.CurrentRow != null)
+            {
+                //pegar a linha selecionada!
+                //                                            (ConverteParaOTipo)pegar linha selecionada do DGV
+                Pokemon PokemonSelecionado = (Pokemon)dgvListaPokemon.CurrentRow.DataBoundItem;
+                //char = "a"
+                //string = "texto diverso"
+                //int = 57
+                //double = 32.65
+                //var
+
+
+                //PokemonSelecionado.fnDescricao();
+
+                FormDetalhesPokemon formD = new FormDetalhesPokemon();
+                formD.pokemonRecebido = PokemonSelecionado;
+
+                // ShowDialog() "forço" o usuário a focar na nova tela
+                // Show() usuário pode usar qualquer tela simultaneamente
+                formD.ShowDialog();
+
+            }else
+            {
+                MessageBox.Show("Selecione um dos Pokemon na lista");
+            }
+            
+        }
+
+        private void btnTreinar_Click(object sender, EventArgs e)
+        {
+            if (dgvListaPokemon.CurrentRow != null)
+            {
+                Pokemon pokemonParaTreinar = (Pokemon)dgvListaPokemon.CurrentRow.DataBoundItem;
+
+                pokemonParaTreinar.fnTreinar();
+
+                dgvListaPokemon.Refresh();
+
+                MessageBox.Show($"o Pokemon {pokemonParaTreinar.Nome} subiu 1 nível", "Alerta de Treinamento");
+            }
+        }
     }
 }
